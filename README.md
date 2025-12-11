@@ -43,7 +43,7 @@ Heart_Disease/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/prathamm-k/Heart-Disease-Risk-Analyser.git
+git clone https://github.com/brundhantej/Heart-Disease-Risk-Analyser.git
 cd Heart-Disease-Risk-Analyser
 ```
 
@@ -103,4 +103,4 @@ This project is open-source and available under the MIT License.
 
 ---
 
-*Created by [prathamm-k](https://github.com/prathamm-k)* 
+*Created by [Brundhan](https://github.com/brundhantej)* 
